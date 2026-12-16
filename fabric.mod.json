@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "obsidianfarm",
+  "version": "1.0.1",
+  "name": "ObsidianFarm",
+  "description": "Client-side obsidian mining helper for Minecraft 1.21.4.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.obsidianfarm.ObsidianFarm"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.4",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+  }
+}
